@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#15131c"><title>Item Shop</title>
+  <link rel="stylesheet" href="shop.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand"><span class="epic">EPIC<br>GAMES</span><span class="fortnite">FORTNITE</span></div>
+    <nav class="mainnav"><button>Discover</button><button>My Library</button><button>Communities</button><button>Create⌄</button><button class="active">Item Shop⌄</button><button>Gift Cards</button><button>Competitive⌄</button><button>More⌄</button></nav>
+    <div class="account"><button class="search">⌕ <span>Search</span></button><span class="globe">◎</span><span class="avatar">w</span><span class="username">warpedmethods</span><button id="balance" class="balance">◉ <b id="balanceValue">594,243</b></button><button class="buy">◉ Buy V-Bucks</button><button class="fortniteBtn">Get Fortnite ↓</button></div>
+  </header>
+  <main id="app">
+    <div class="shopHead"><button class="back">‹</button><span class="epic mini">EPIC<br>GAMES</span><b>ITEM SHOP</b><button class="share">⌯</button></div>
+    <div id="balancePop" class="balancePop" hidden><b>YOUR V-BUCKS</b><strong>◉ <span id="popValue">591,443</span></strong><div><input id="balanceInput" type="number" value="591443"><button id="setBalance">SET</button></div><div class="quick"><button data-add="1000">+1,000</button><button data-add="2800">+2,800</button><button data-add="5000">+5,000</button><button data-add="13500">+13,500</button></div><button id="resetBalance" class="reset">Reset to 0</button></div>
+    <div class="layout"><aside><button class="filter">FILTERS　☷</button><div id="categories" class="categories"></div></aside><section id="content"></section></div>
+  </main>
+  <div id="modal" class="modal" hidden></div>
+  <script src="shop.js"></script>
+</body>
+</html>
